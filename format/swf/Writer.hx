@@ -1664,7 +1664,7 @@ class Writer {
 			if( info.startPos != null ) length += 4;
 			if( info.endPos != null ) length += 4;
 			if( info.numLoops != null ) length += 2;
-			if( info.envelope != null ) length += 1 + info.envelope.length * 6;
+			if( info.envelope != null ) length += 1 + info.envelope.length * 8;
 			writeTID(TagId.StartSound, length);
 			o.writeUInt16(id);
 			writeStartSoundInfo(info);
@@ -1674,7 +1674,7 @@ class Writer {
 			if( info.startPos != null ) length += 4;
 			if( info.endPos != null ) length += 4;
 			if( info.numLoops != null ) length += 2;
-			if( info.envelope != null ) length += 1 + info.envelope.length * 6;
+			if( info.envelope != null ) length += 1 + info.envelope.length * 8;
 			writeTID(TagId.StartSound2, length);
 			o.writeString(className);
 			writeStartSoundInfo(info);
